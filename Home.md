@@ -22,6 +22,56 @@ The application currently offers three fine-tuned Qwen2.5-32B variants:
 
 New accounts receive a limited free trial. Additional credits are available for purchase.
 
+## 📱 Amphora Android Beta: Join the Testing Program!
+
+Amphora is now available as an Android app!
+
+I've been working on bringing Amphora beyond the browser, and the first Android beta is ready for testing.
+
+Amphora is an AI reasoning partner built around a fine-tuned Qwen 32B model, designed to explore ideas, challenge assumptions, and encourage thoughtful conversations.
+
+I'm inviting early users to try the Android version and help shape its development.
+
+### 🚀 Get Amphora for Android
+
+**[Join the Amphora Android Beta](https://appdistribution.firebase.dev/i/e78f12874d97a2b4)**
+
+Getting started is simple:
+
+1. Open the invitation link on your Android phone.
+2. Sign in with your Google account.
+3. Accept the beta invitation.
+4. Follow the installation instructions.
+5. Launch Amphora and start chatting!
+
+### 🔒 Distributed Through Google Firebase
+
+Amphora's Android beta is distributed through **Google Firebase App Distribution**, Google's platform for delivering applications to testers.
+
+The Android package is digitally signed, and Amphora's website includes Android Digital Asset Links configuration to associate the application with its official website.
+
+Firebase manages beta enrollment and provides access to the application through its testing platform.
+
+Because this is an early-access release, installation takes place through Firebase rather than the Google Play Store.
+
+**You can verify that you're using the official beta by starting with the invitation link provided on this wiki.**
+
+### 💚 Help Improve Amphora
+
+I'd love feedback on:
+
+- The Android installation experience.
+- Mobile usability.
+- Conversation and reasoning quality.
+- Bugs or unexpected behavior.
+- Features you'd like to see improved.
+
+### 🌐 Prefer the Browser?
+
+Amphora is also available as an installable web application.
+
+**[Open Amphora](https://amphora-32b-reasoning-partner.web.app/)**
+
 ## 🧠 The Research Behind Amphora
 
 Amphora began with a question:
